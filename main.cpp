@@ -137,7 +137,7 @@ int main()
         break;    
         case 7:
             cout<<"LOVE YOU FOREVER AND ALWAYS >.< "<<endl;    
-            }    
+    
     }//The end of switch statement.....
     }while(choice!=7);//The end of while statement....
 return 0;
