@@ -79,6 +79,7 @@ int main()
                      cout<<"Mark : "<<mark[r]<<endl;
                      cout<<"ID : "<<ID[r]<<endl; break;}
             }       
+        break;
         case 4:
             cout<<"Enter the name of the student that you want to edit : "<<endl;
             cin>>name2;
